@@ -1,7 +1,11 @@
-# Welcome to the AI Swarm GitHub Organization
+# aiswarm
 
-If you want to try out the AI Swarm, check out the [Conductor](https://github.com/aiswarm/conductor) project. It bundles all necessary components to provide easy access to the web UI and the CLI.
+A way of working for your own AI agents: they propose before they act, ask one clear question at a time, record
+your decisions, check their work, and turn your corrections into rules.
 
-For documentation, examples, and other resources to help you get started with AI Swarm, check out the [AI Swarm Community Repository](https://github.com/aiswarm/aiswarm).
+To start, open your agent (Google Antigravity, Claude Code or Codex) in an empty folder and tell it: "Read
+https://raw.githubusercontent.com/aiswarm/aiswarm/main/BOOT.md and follow it." Details are in
+[aiswarm/aiswarm](https://github.com/aiswarm/aiswarm).
 
-If you'd like to build your own plugin for the AI Swarm, look at the different plugins we're already using as a starting point below. The names should be self-explanatory.
+The other repos here belong to an older JavaScript framework for running groups of agents. They are archived and no
+longer maintained.
